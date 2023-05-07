@@ -1,9 +1,9 @@
 Welcome to the e2e_ghost_testing wiki!
 
 Kraken
-Pros:
-
-Contras:
+| Pros | Contras |
+|------|---------|
+|      |         |
 
 Cypress
 Pros:
