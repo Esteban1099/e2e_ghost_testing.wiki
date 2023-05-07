@@ -20,10 +20,3 @@
 | Pros | Contras |
 |------|---------|
 |      |         |
-
-
-1. dsd
-1.1. sds
-* sdasd
-1.2. sdsd
-* sadasda
