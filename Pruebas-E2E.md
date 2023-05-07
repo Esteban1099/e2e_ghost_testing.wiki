@@ -14,7 +14,7 @@
 | Permite optimizar el tiempo de pruebas debido a la ejecución paralela de todos los escenarios del feature | Si la aplicación genera muchos componentes dinámicamente, es muy difícil apuntar al elemento que se requiere para poder hacer las pruebas. |
 | La integración con Cucumber permite revisar pruebas en lenguaje natural, haciendo la prueba más entendible para el usuario | Si se cuenta con más de un escenario en un feature la ejecución paralela puede generar inconsistencias o fallos en las pruebas. |
 | En aplicaciones estáticas es una herramienta bastante funcional. | No permite ejecutar más de un feature a la vez; obligando a una ejecución manual de cada feature. |
-|| La documentación de Kraken es mínima dejando la solución de incidentes al automatizador. |
+| La instalación inicial es bastante sencilla, permitiendo iniciar la automatización de pruebas con prontitud. | La documentación de Kraken es mínima dejando la solución de incidentes al automatizador. |
 
 ### Cypress
 | Pros | Contras |
