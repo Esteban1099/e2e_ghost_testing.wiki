@@ -1,11 +1,11 @@
-Welcome to the e2e_ghost_testing wiki!
+# Pros y Contras de Herramientas de Pruebas E2E
 
-Kraken
+### Kraken
 | Pros | Contras |
 |------|---------|
 |      |         |
 
-Cypress
-Pros:
-
-Contras:
+### Cypress
+| Pros | Contras |
+|------|---------|
+|      |         |
