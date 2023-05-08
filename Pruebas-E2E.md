@@ -19,6 +19,8 @@
 ### Cypress
 | Pros | Contras |
 |------|---------|
-|      |         |
+| Permite reutilizar métodos para probar diferentes escenarios | Al ser una ejecución secuencial se demora mas en finalizar todos los escenarios |
+| Se encuentra bastante documentación para mejorar los escenarios de prueba |  |
+| La herramienta es fácil de manejar si no tienes conocimientos en cypress pero si desarrollando en JS|  |
 
 
