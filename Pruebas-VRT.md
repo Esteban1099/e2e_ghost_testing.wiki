@@ -17,4 +17,6 @@
 ### BackstopJS
 | Pros | Contras |
 |------|---------|
-|      |         |
+| Genera un reporte html de forma automática | En cada ejecución se guarda las imágenes usadas incrementando considerablemente el tamaño de la carpeta de archivos|
+| Permite el uso de múltiples archivos de configuración |  No es amigable si se requiere modificar o crear un reporte personalizado |
+| Permite ajustar valor del porcentaje de comparación para aprobar o fallar la prueba ||
