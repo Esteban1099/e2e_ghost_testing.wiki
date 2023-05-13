@@ -1,3 +1,6 @@
 # E2E Ghost Testing
 
-## [Pruebas E2E](Pruebas-E2E)
+## Pros y Contras
+
+### [Pruebas E2E](Pruebas-E2E)
+### [Pruebas VRT](Pruebas-VRT)
