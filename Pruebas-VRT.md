@@ -11,7 +11,8 @@
 ### ResembleJS
 | Pros | Contras |
 |------|---------|
-|      |         |
+| La comparación de pantallazos es bastante detallado, lo que permite encontrar diferencias fácilmente sin importar el porcentaje de cambio. | La aplicación genera problemas si se tienen pantallas adicionales que sólo existen en el Before o en el After |
+| El análisis de las imágenes es bastante rápido teniendo en cuenta el alto nivel de detalle en la comparación. | La comparación no es tan efectiva si las imágenes a comparar tienen dimensiones diferentes porque en vez de sobreponerlas sin ajustes, las redimensiona causando que se generen falsos positivos en la comparación. |
 
 ### BackstopJS
 | Pros | Contras |
