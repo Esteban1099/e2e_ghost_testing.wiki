@@ -1,5 +1,5 @@
 # Pros y Contras de Herramientas de Pruebas VRT
-## Equipo 8
+### Equipo 8
 * Esteban Reyes Marcelo
 
 * Johanna Beltran
