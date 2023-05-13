@@ -1,6 +1,6 @@
 # E2E Ghost Testing
 
-## Pros y Contras
+## Pruebas E2E
 
-### [Pruebas E2E](Pruebas-E2E)
-### [Pruebas VRT](Pruebas-VRT)
+### [Pros y Contras Kraken y Cypress](Pruebas-E2E)
+### [Pros y Contras ResembleJS y BackstopJS](Pruebas-VRT)
