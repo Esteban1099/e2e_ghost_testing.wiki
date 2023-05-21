@@ -29,21 +29,22 @@ Aquellas pruebas que se realizaron de frontera en los formularios se implementó
 19. Crear publicación y agendar su publicación sin llenar la fecha – Tipo: Pruebas de robustez – Datos: vacíos
 20. Crear página y agendar su publicación sin llenar la fecha – Tipo: Pruebas de robustez – Datos: vacíos
 21. Crear miembro sin nombre – Tipo: Pruebas de robustez - Datos: vacíos 
-22. Crear primera navegacion sin label – Tipo: Pruebas de robustez - Datos: vacíos 
-23. Crear segunda navegacion sin label – Tipo: Pruebas de robustez - Datos: vacíos 
-24. Crear invitacion para staff con email valido - Tipo: Pruebas de robustez – Datos: aleatorio dinámico
-25. Crear invitacion para staff con email valido (190 caracteres) - Tipo: Pruebas de frontera – Datos:  aleatorio dinámico
-26. Crear invitacion para staff con email invalido (191 caracteres) - Tipo: Pruebas de frontera – Datos: aleatorio dinámico
-27. Crear invitacion para staff con email invalido - Tipo: Pruebas de robustez – Datos: aleatorio dinámico
-28. Crear invitacion para staff sin email – Tipo: Pruebas de robustez - Datos: vacíos 
+22. Crear primera navegación sin label – Tipo: Pruebas de robustez - Datos: vacíos 
+23. Crear segunda navegación sin label – Tipo: Pruebas de robustez - Datos: vacíos 
+24. Crear invitación para staff con email valido - Tipo: Pruebas de robustez – Datos: aleatorio dinámico
+25. Crear invitación para staff con email valido (190 caracteres) - Tipo: Pruebas de frontera – Datos:  aleatorio dinámico
+26. Crear invitación para staff con email invalido (191 caracteres) - Tipo: Pruebas de frontera – Datos: aleatorio dinámico
+27. Crear invitación para staff con email invalido - Tipo: Pruebas de robustez – Datos: aleatorio dinámico
+28. Crear invitación para staff sin email – Tipo: Pruebas de robustez - Datos: vacíos 
 29. Crear miembro sin email – Tipo: Pruebas de robustez - Datos: vacíos 
 30. Crear miembro email repetido – Tipo: Pruebas de robustez - Datos: pool de datos a-priori 
 31. Crear miembro con nombre de caracteres especiales – Tipo: Pruebas de robustez - Datos: pool de datos a-priori 
-32. Crear miembro con nombre de numeros – Tipo: Pruebas de robustez - Datos: aleatorio dinámico
+32. Crear miembro con nombre de números – Tipo: Pruebas de robustez - Datos: aleatorio dinámico
 33. Crear miembro con (10 caracteres) en el campo note - Tipo: Pruebas de frontera – Datos:  pool de datos (pseudo) aleatorio dinámico 
 34. Crear miembro con (500 caracteres) en el campo note - Tipo: Pruebas de frontera – Datos:  pool de datos (pseudo) aleatorio dinámico 
 35. Crear miembro con (501 caracteres) en el campo note - Tipo: Pruebas de frontera – Datos:  pool de datos (pseudo) aleatorio dinámico 
 36. Crear miembro con (191 caracteres) en el campo nombre - Tipo: Pruebas de frontera – Datos:  pool de datos (pseudo) aleatorio dinámico 
 37. Crear miembro con (192 caracteres) en el campo nombre - Tipo: Pruebas de frontera – Datos:  pool de datos (pseudo) aleatorio dinámico 
-
-
+38. Crear post sin titulo – Tipo: Pruebas de robustez - Datos: vacíos 
+39. Crear post con titulo numérico – Tipo: Pruebas de robustez - Datos: aleatorio dinámico
+40. Crear post con titulo de caracteres especiales  – Tipo: Pruebas de robustez - Datos: pool de datos a-priori 
